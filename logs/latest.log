@@ -1,0 +1,12 @@
+[10:50:20] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[10:50:21] [ServerMain/INFO]: Loaded 1470 recipes
+[10:50:21] [ServerMain/INFO]: Loaded 1584 advancements
+[10:50:22] [Server thread/INFO]: Starting minecraft server version 1.21.11
+[10:50:22] [Server thread/INFO]: Loading properties
+[10:50:22] [Server thread/INFO]: Default game type: SURVIVAL
+[10:50:22] [Server thread/INFO]: Generating keypair
+[10:50:22] [Server thread/INFO]: Starting Minecraft server on 192.168.1.9:25565
+[10:50:22] [Server thread/INFO]: Preparing level "world"
+[10:50:23] [Server thread/INFO]: Loading 0 persistent chunks...
+[10:50:23] [Server thread/INFO]: Time elapsed: 14 ms
+[10:50:23] [Server thread/INFO]: Done (0.484s)! For help, type "help"
